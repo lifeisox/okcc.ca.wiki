@@ -1,0 +1,1 @@
+[How to Install XAMPP and WordPress Locally](https://themeisle.com/blog/install-xampp-and-wordpress-locally/)
