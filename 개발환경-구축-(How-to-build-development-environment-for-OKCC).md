@@ -19,4 +19,7 @@ GRANT ALL PRIVILEGES ON u853737423_web.* TO 'u853737423_root'@'localhost' WITH G
 ```
 
 3. Cloning
+   * under construction
+
 4. Set up Wordpress
+   * under construction
